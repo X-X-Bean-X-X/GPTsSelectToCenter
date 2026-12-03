@@ -1,5 +1,9 @@
 # GPT's Select to Center by X_Bean_X
 
+## Compatibility release 1.420.9
+
+Built for Cities: Skylines II 1.7.0f1 on Windows. The existing mod name and settings identifiers carry forward.
+
 Source by **X_Bean_X** for the Cities: Skylines II mod **GPT's Select to Center by X_Bean_X**.
 
 [Paradox Mods listing](https://mods.paradoxplaza.com/mods/138166/Windows) â€” version **1.0.3**.

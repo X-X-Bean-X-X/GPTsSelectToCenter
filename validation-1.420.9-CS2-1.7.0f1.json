@@ -1,0 +1,24 @@
+{
+  "mod": "GPT's Select to Center by X_Bean_X",
+  "version": "1.420.9",
+  "gameVersion": "1.7.0f1",
+  "referenceGameAssemblySHA256": "7e90cbafeccca140f70e91fd7f57c5c4bda5c1a7797187eb01bc05f6593b2760",
+  "sourceBaseline": "ce149d500d9f6f08af028bdacf3843f42d582534",
+  "compiler": "Roslyn with installed CS2 assemblies",
+  "officialPostProcessing": true,
+  "assemblyLoadedAtMainMenu": true,
+  "gameplayScenarioRetested": false,
+  "existingRegressionSuite": false,
+  "releaseArchive": "Select to Center 1.420.9 Windows.zip",
+  "archiveSHA256": "350753ac81431e2696bb65ae12ad90d7683da46cb6697c66284c812065e626bf",
+  "files": [
+    {
+      "name": "FollowZMouse_win_x86_64.dll",
+      "sha256": "c4eead72d5bcb8c3805ace19ce05535647534d08ce35497b16248ab2adb8024f"
+    },
+    {
+      "name": "FollowZMouse.dll",
+      "sha256": "e02ebb039022a6b10a126da34218809eb2019eac47fda137aaa2ba3d13ad6419"
+    }
+  ]
+}
