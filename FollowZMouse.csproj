@@ -2,9 +2,9 @@
 
 	<PropertyGroup>
 		<Configurations>Debug;Release</Configurations>
-        <Version>1.420.9</Version>
-        <AssemblyVersion>1.420.9.0</AssemblyVersion>
-        <FileVersion>1.420.9.0</FileVersion>
+        <Version>1.420.10</Version>
+        <AssemblyVersion>1.420.10.0</AssemblyVersion>
+        <FileVersion>1.420.10.0</FileVersion>
         <Company>X_Bean_X</Company>
         <Product>GPT's Select to Center by X_Bean_X</Product>
 	</PropertyGroup>
@@ -68,6 +68,8 @@
 	</ItemGroup>
 
 	<ItemGroup>
+		<Compile Remove="build\**\*.cs" />
+		<None Update="ui\GPTSelectToCenterToolbar.mjs;ui\GPTSelectToCenterToolbar.png" CopyToOutputDirectory="PreserveNewest" TargetPath="%(Filename)%(Extension)" />
 		<None Include="$(ModPropsFile)" Link="Properties\Mod.props" />
 		<None Include="$(ModTargetsFile)" Link="Properties\Mod.targets" />
 	</ItemGroup>

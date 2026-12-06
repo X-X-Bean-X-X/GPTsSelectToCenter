@@ -1,4 +1,4 @@
-﻿using Colossal.IO.AssetDatabase;
+using Colossal.IO.AssetDatabase;
 using Colossal.Logging;
 using Game;
 using Game.Input;
@@ -51,6 +51,7 @@ namespace SelectToCenter
             AssetDatabase.global.LoadSettings("SelectToCenter", m_Setting, new Setting(this));
 
             updateSystem.UpdateAt<AutoCenterSelectionSystem>(SystemUpdatePhase.UIUpdate);
+            updateSystem.UpdateAt<ToolbarSystem>(SystemUpdatePhase.UIUpdate);
         }
 
         public void OnDispose()

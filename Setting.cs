@@ -1,4 +1,4 @@
-﻿using Colossal;
+using Colossal;
 using Colossal.IO.AssetDatabase;
 using Game.Input;
 using Game.Modding;
@@ -80,14 +80,14 @@ namespace SelectToCenter
                 { m_Setting.GetOptionLabelLocaleID(nameof(Setting.Enabled)), "Enabled" },
                 { m_Setting.GetOptionDescLocaleID(nameof(Setting.Enabled)), "Turn the mod on or off." },
 
-                { m_Setting.GetOptionLabelLocaleID(nameof(Setting.RequireArmForNextSelection)), "Only center when SHIFT + ALT + Z is pressed before selecting an object" },
+                { m_Setting.GetOptionLabelLocaleID(nameof(Setting.RequireArmForNextSelection)), "Only center when the arm hotkey is pressed before selecting an object" },
                 { m_Setting.GetOptionDescLocaleID(nameof(Setting.RequireArmForNextSelection)), "When off, the mod centers on every selected object" },
 
                 { m_Setting.GetOptionLabelLocaleID(nameof(Setting.KeepFocusOnSelect)), "Keep object in focus when selecting (Will not work w/game controllers)" },
                 { m_Setting.GetOptionDescLocaleID(nameof(Setting.KeepFocusOnSelect)), "Keep object in focus when selecting (Will not work w/game controllers)" },
 
                 { m_Setting.GetOptionLabelLocaleID(nameof(Setting.ArmNextSelectionBinding)), "Arm next selection hotkey" },
-                { m_Setting.GetOptionDescLocaleID(nameof(Setting.ArmNextSelectionBinding)), "Press SHIFT + ALT + Z, then select an object to center it" },
+                { m_Setting.GetOptionDescLocaleID(nameof(Setting.ArmNextSelectionBinding)), "Press the configured hotkey, then select an object to center it" },
 
                 { m_Setting.GetOptionLabelLocaleID(nameof(Setting.ResetBindings)), "Reset key bindings" },
                 { m_Setting.GetOptionDescLocaleID(nameof(Setting.ResetBindings)), "Reset all GPT's Select to Center key bindings." },

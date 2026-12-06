@@ -1,5 +1,11 @@
 # GPT's Select to Center by X_Bean_X
 
+## Toolbar menu in 1.420.10
+
+Click the Select to Center thumbnail in the upper-left toolbar to change the three camera options, edit the arm-next-selection hotkey, or reset key bindings. The toolbar and the Options page use the same saved settings.
+
+To compile and package locally, run `.\Build-Offline.ps1 -Compiler <path to csc.exe>` with the official modding toolchain available. The build output is under `build/package`.
+
 ## Compatibility release 1.420.9
 
 Built for Cities: Skylines II 1.7.0f1 on Windows. The existing mod name and settings identifiers carry forward.
