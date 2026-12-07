@@ -1,4 +1,4 @@
-﻿using Game;
+using Game;
 using Game.Rendering;
 using Game.UI.InGame;
 using Unity.Entities;
@@ -127,7 +127,7 @@ namespace SelectToCenter
             m_SelectedInfoSystem.Focus(entity);
             m_StopFollowAt = Mod.Settings.KeepFocusOnSelect
                 ? -1d
-                : World.Time.ElapsedTime + Setting.kHoldSeconds;
+                : World.Time.ElapsedTime + SelectToCenterSettings.kHoldSeconds;
         }
 
         private bool HasReachedCenter()

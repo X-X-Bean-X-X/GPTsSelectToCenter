@@ -15,19 +15,19 @@ namespace SelectToCenter
 
         public const string kArmActionName = "ArmNextSelection";
 
-        public static Setting Settings { get; private set; }
+        public static SelectToCenterSettings Settings { get; private set; }
         public static ProxyAction ArmAction { get; private set; }
 
         private static bool s_NextSelectionArmed;
         private static bool s_ClearSelectionRequested;
 
-        private Setting m_Setting;
+        private SelectToCenterSettings m_Setting;
 
         public void OnLoad(UpdateSystem updateSystem)
         {
             log.Info(nameof(OnLoad));
 
-            m_Setting = new Setting(this);
+            m_Setting = new SelectToCenterSettings(this);
             Settings = m_Setting;
 
             m_Setting.RegisterInOptionsUI();
@@ -48,7 +48,7 @@ namespace SelectToCenter
                 };
             }
 
-            AssetDatabase.global.LoadSettings("SelectToCenter", m_Setting, new Setting(this));
+            AssetDatabase.global.LoadSettings("SelectToCenter", m_Setting, new SelectToCenterSettings(this));
 
             updateSystem.UpdateAt<AutoCenterSelectionSystem>(SystemUpdatePhase.UIUpdate);
             updateSystem.UpdateAt<ToolbarSystem>(SystemUpdatePhase.UIUpdate);

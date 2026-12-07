@@ -29,7 +29,7 @@ namespace SelectToCenter
             AddBinding(new TriggerBinding(Group, "resetBindings", ResetBindings));
         }
 
-        private void BindToggle(string key, Func<Setting, bool> get, Action<Setting, bool> set)
+        private void BindToggle(string key, Func<SelectToCenterSettings, bool> get, Action<SelectToCenterSettings, bool> set)
         {
             AddUpdateBinding(new GetterValueBinding<bool>(Group, key, () =>
             {
@@ -48,7 +48,7 @@ namespace SelectToCenter
             }));
         }
 
-        private static Setting ActiveSettings()
+        private static SelectToCenterSettings ActiveSettings()
         {
             var game = GameManager.instance;
             if (game == null || game.gameMode != GameMode.Game || game.isGameLoading)

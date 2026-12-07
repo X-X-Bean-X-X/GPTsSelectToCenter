@@ -16,7 +16,7 @@ namespace SelectToCenter
         ActionType.Button,
         usages: new string[] { Usages.kMenuUsage, "SelectToCenterArmNextSelection" },
         interactions: new string[] { "UIButton" })]
-    public class Setting : ModSetting
+    public class SelectToCenterSettings : ModSetting
     {
         public const string kSection = "Main";
         public const string kGeneralGroup = "General";
@@ -24,7 +24,7 @@ namespace SelectToCenter
 
         public const float kHoldSeconds = 0.444f;
 
-        public Setting(IMod mod) : base(mod)
+        public SelectToCenterSettings(IMod mod) : base(mod)
         {
             SetDefaults();
         }
@@ -58,9 +58,9 @@ namespace SelectToCenter
 
     public class LocaleEN : IDictionarySource
     {
-        private readonly Setting m_Setting;
+        private readonly SelectToCenterSettings m_Setting;
 
-        public LocaleEN(Setting setting)
+        public LocaleEN(SelectToCenterSettings setting)
         {
             m_Setting = setting;
         }
@@ -72,25 +72,25 @@ namespace SelectToCenter
             return new Dictionary<string, string>
             {
                 { m_Setting.GetSettingsLocaleID(), "GPT's Select to Center" },
-                { m_Setting.GetOptionTabLocaleID(Setting.kSection), "Main" },
+                { m_Setting.GetOptionTabLocaleID(SelectToCenterSettings.kSection), "Main" },
 
-                { m_Setting.GetOptionGroupLocaleID(Setting.kGeneralGroup), "General" },
-                { m_Setting.GetOptionGroupLocaleID(Setting.kKeybindingGroup), "Key Binding" },
+                { m_Setting.GetOptionGroupLocaleID(SelectToCenterSettings.kGeneralGroup), "General" },
+                { m_Setting.GetOptionGroupLocaleID(SelectToCenterSettings.kKeybindingGroup), "Key Binding" },
 
-                { m_Setting.GetOptionLabelLocaleID(nameof(Setting.Enabled)), "Enabled" },
-                { m_Setting.GetOptionDescLocaleID(nameof(Setting.Enabled)), "Turn the mod on or off." },
+                { m_Setting.GetOptionLabelLocaleID(nameof(SelectToCenterSettings.Enabled)), "Enabled" },
+                { m_Setting.GetOptionDescLocaleID(nameof(SelectToCenterSettings.Enabled)), "Turn the mod on or off." },
 
-                { m_Setting.GetOptionLabelLocaleID(nameof(Setting.RequireArmForNextSelection)), "Only center when the arm hotkey is pressed before selecting an object" },
-                { m_Setting.GetOptionDescLocaleID(nameof(Setting.RequireArmForNextSelection)), "When off, the mod centers on every selected object" },
+                { m_Setting.GetOptionLabelLocaleID(nameof(SelectToCenterSettings.RequireArmForNextSelection)), "Only center when the arm hotkey is pressed before selecting an object" },
+                { m_Setting.GetOptionDescLocaleID(nameof(SelectToCenterSettings.RequireArmForNextSelection)), "When off, the mod centers on every selected object" },
 
-                { m_Setting.GetOptionLabelLocaleID(nameof(Setting.KeepFocusOnSelect)), "Keep object in focus when selecting (Will not work w/game controllers)" },
-                { m_Setting.GetOptionDescLocaleID(nameof(Setting.KeepFocusOnSelect)), "Keep object in focus when selecting (Will not work w/game controllers)" },
+                { m_Setting.GetOptionLabelLocaleID(nameof(SelectToCenterSettings.KeepFocusOnSelect)), "Keep object in focus when selecting (Will not work w/game controllers)" },
+                { m_Setting.GetOptionDescLocaleID(nameof(SelectToCenterSettings.KeepFocusOnSelect)), "Keep object in focus when selecting (Will not work w/game controllers)" },
 
-                { m_Setting.GetOptionLabelLocaleID(nameof(Setting.ArmNextSelectionBinding)), "Arm next selection hotkey" },
-                { m_Setting.GetOptionDescLocaleID(nameof(Setting.ArmNextSelectionBinding)), "Press the configured hotkey, then select an object to center it" },
+                { m_Setting.GetOptionLabelLocaleID(nameof(SelectToCenterSettings.ArmNextSelectionBinding)), "Arm next selection hotkey" },
+                { m_Setting.GetOptionDescLocaleID(nameof(SelectToCenterSettings.ArmNextSelectionBinding)), "Press the configured hotkey, then select an object to center it" },
 
-                { m_Setting.GetOptionLabelLocaleID(nameof(Setting.ResetBindings)), "Reset key bindings" },
-                { m_Setting.GetOptionDescLocaleID(nameof(Setting.ResetBindings)), "Reset all GPT's Select to Center key bindings." },
+                { m_Setting.GetOptionLabelLocaleID(nameof(SelectToCenterSettings.ResetBindings)), "Reset key bindings" },
+                { m_Setting.GetOptionDescLocaleID(nameof(SelectToCenterSettings.ResetBindings)), "Reset all GPT's Select to Center key bindings." },
 
                 { m_Setting.GetBindingKeyLocaleID(Mod.kArmActionName), "Arm next selection key" },
                 { m_Setting.GetBindingMapLocaleID(), "GPT's Select to Center key bindings" },
